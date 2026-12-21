@@ -1,5 +1,5 @@
-# nba-contract-valuation
-NBA Contract Valuation & Financial Risk Modeling
+## nba-contract-valuation
+#NBA Contract Valuation & Financial Risk Modeling
 
 Author: Dyson Yanky
 Actuarial Science | The Ohio State University
@@ -76,3 +76,8 @@ Source datasets are not redistributed in this repository. Running the scripts re
 Career Applications
 
 This project demonstrates transferable skills in sports analytics, actuarial science, predictive modeling, financial risk management and quantitative decision-making.
+
+##Financial Dashboard
+
+![NBA Financial Dashboard]
+(NBA_Financial_Dashboard.png)
