@@ -1,83 +1,60 @@
 ## nba-contract-valuation
-#NBA Contract Valuation & Financial Risk Modeling
+# NBA Contract Valuation & Financial Risk Modeling
 
-Author: Dyson Yanky
-Actuarial Science | The Ohio State University
+**Author:** Dyson Yanky  
+The Ohio State University | Actuarial Science  
 SOA Exam FM Passed
 
-Project Overview
+## Project Overview
 
-This independent project applies statistical modeling, machine learning and actuarial risk analysis to NBA player contracts and team financial efficiency.
+This project applies statistical modeling, machine learning and financial risk analysis to NBA player contracts and team financial efficiency.
 
-The objective is to estimate player salaries based on historical performance, identify potential contract inefficiencies and evaluate financial uncertainty.
+## Data
 
-Data
+- Three seasons of NBA player statistics
+- 425 matched player salary records
+- Approximately $5.6 billion in reported salaries
+- All 30 NBA teams represented
+- Sources: NBA API and Basketball Reference
 
-Three seasons of NBA player performance statistics
+## Technical Methods
 
-425 matched player salary records
+- Data cleaning and integration
+- Linear and Ridge Regression
+- Random Forest
+- Gradient Boosting
+- Cross-validation
+- Hyperparameter tuning
+- Monte Carlo simulation
+- Financial stress testing
 
-Approximately $5.6 billion in reported player salaries
+## Key Findings
 
-Analysis covering all 30 NBA teams
+- Approximately 44% reduction in mean absolute error compared with the baseline model
+- Estimated mean absolute error of $5.55 million
+- Player contract and team financial efficiency analysis
+- Quantification of salary estimation uncertainty
 
-Technical Methods
+## Financial Dashboard
 
-Data cleaning and integration
+![NBA Financial Dashboard](NBA_Financial_Dashboard.png)
 
-Exploratory data analysis
+## Project Files
 
-Linear and Ridge Regression
+- [Player Valuation Code](NBA_Player_Valuation.py)
+- [Dashboard Code](NBA_Dashboard.py)
+- [Final Project Report](NBA_Contract_Valuation_Report.pdf)
 
-Random Forest
+## Tools
 
-Gradient Boosting
+Python, pandas, NumPy, scikit-learn, Matplotlib and Excel.
 
-Cross-validation and hyperparameter tuning
+## Limitations
 
-Monte Carlo simulation
+Estimated salaries are statistical benchmarks, not definitive player valuations. Results depend on historical data and modeling assumptions.
 
-Financial stress testing
+Original source datasets are not redistributed. Running the scripts requires the original input data and Python dependencies.
 
-Data visualization
+## Career Applications
 
-Key Findings
-
-Reduced mean absolute error by approximately 44% compared with the baseline model.
-
-Achieved an estimated mean absolute error of $5.55 million.
-
-Evaluated player contracts using model-estimated versus actual salaries.
-
-Analyzed team-level financial efficiency.
-
-Used Monte Carlo simulation to illustrate salary estimation uncertainty.
-
-Tools
-
-Python, pandas, NumPy, scikit-learn, Matplotlib and Microsoft Excel.
-
-Project Files
-
-NBA_Player_Valuation.py — Statistical modeling and financial analysis
-
-NBA_Dashboard.py — Dashboard generation
-
-NBA_Financial_Dashboard.png — Final visualization
-
-NBA_Contract_Valuation_Report.pdf — Comprehensive project report
-
-Limitations
-
-Model-estimated salaries are statistical benchmarks rather than definitive player valuations. Results depend on available historical data and modeling assumptions.
-
-Source datasets are not redistributed in this repository. Running the scripts requires the original input data and appropriate Python dependencies.
-
-Career Applications
-
-This project demonstrates transferable skills in sports analytics, actuarial science, predictive modeling, financial risk management and quantitative decision-making.
-
-##Financial Dashboard
-
-![NBA Financial Dashboard]
-(NBA_Financial_Dashboard.png)
+Sports analytics, actuarial science, financial modeling, predictive analytics and quantitative risk management.
